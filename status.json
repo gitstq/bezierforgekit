@@ -1,0 +1,11 @@
+{
+  "name": "BezierForgeKit",
+  "slug": "bezierforgekit",
+  "topic": "贝塞尔曲线工具（任意阶曲线求值、de Casteljau、分割/升阶、弧长近似、SVG path 生成、CLI）",
+  "stage": "待发布",
+  "progress": 100,
+  "tests_passed": 43,
+  "tests_total": 43,
+  "updated_at": "2026-12-30T13:00:46+08:00",
+  "note": "原名 BezierKit 精确名已被占用（hfutrell/BezierKit、EconViz/bezierkit），改用变体名 BezierForgeKit，web 搜索无精确名仓库命中；已扫全部 status.json name，无贝塞尔同功能项目，与 PromptProof/BrailleForge/LogVeil/SpanCalc/PyDeadwood/FlakePeek/ISBNKit 不重复，目录按任务保留 bezierkit。本地完成待发布：零依赖 Python，43/43 测试全过（含全新复制目录复跑），MIT，三语 README，git 3 条 Angular 提交无远程，未发布、未推送、未用令牌。"
+}
